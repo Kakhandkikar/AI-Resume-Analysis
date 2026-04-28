@@ -1,0 +1,26 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background: #eef2ff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.App{
+  display: flex;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+@media screen and (max-width:780px){
+  .App{
+    flex-direction: column;
+  }
+}

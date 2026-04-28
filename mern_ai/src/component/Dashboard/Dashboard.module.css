@@ -1,0 +1,382 @@
+.Dashboard {
+    flex: 0.8;
+    height: 100vh;
+    overflow: auto;
+    padding: 36px;
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    background: linear-gradient(180deg, #f4f8ff, #eef2ff);
+    box-sizing: border-box;
+}
+
+.DashboardLeft {
+    width: 70%;
+    padding: 28px;
+    height: fit-content;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #e5e9ff;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(19, 43, 117, 0.12);
+    animation: fadeSlideIn 0.45s ease;
+}
+
+.DashboardHeaderTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #3f4ecf;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.DashboardHeaderLargeTitle {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0c1440;
+    line-height: 1.2;
+}
+
+.headerSubTitle {
+    margin: 12px 0 0;
+    color: #4a5475;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+.alertInfo {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 12px 20px rgba(21, 61, 163, 0.08);
+    margin: 26px 0;
+    font-size: 15px;
+    color: #1d2757;
+    border: 1px solid #dfe8ff;
+    background: #f9fbff;
+}
+
+.dashboardInstruction {
+    margin: 10px 0 0 18px;
+    padding-left: 10px;
+    line-height: 1.5;
+}
+
+
+.DashboardUploadResume {
+    display: flex;
+    gap: 20px;
+}
+
+
+.DashboardResumeBlock {
+    width: 100%;
+    background-color: white;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 20px rgba(31, 71, 172, 0.1);
+    font-size: 18px;
+    display: grid;
+    gap: 12px;
+}
+
+.blockTitle {
+    font-weight: 700;
+    color: #162160;
+}
+
+.fileName {
+    font-size: 14px;
+    color: #57608c;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.DashboardInputField {
+    display: flex;
+    align-items: center;
+}
+
+.analyzeAIBtn {
+    font-size: 14px;
+    cursor: pointer;
+    padding: 12px 18px;
+    width: fit-content;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(120deg, #4767ff, #7d4dff);
+    border-radius: 10px;
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analyzeAIBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px rgba(73, 85, 221, 0.28);
+}
+
+input {
+    display: none;
+}
+
+.jobDescBlock {
+    margin-top: 20px;
+    display: grid;
+    gap: 16px;
+}
+
+.jobDesc {
+    box-sizing: border-box;
+    display: grid;
+    gap: 10px;
+}
+
+.inputLabel {
+    font-weight: 600;
+    color: #1f2b6e;
+}
+
+.textArea {
+    outline: none;
+    border-radius: 12px;
+    border: 1px solid #cad6ff;
+    padding: 12px 14px;
+    box-sizing: border-box;
+    width: 100%;
+    resize: none;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background-color: #fff;
+}
+
+.textArea:focus {
+    border-color: #5669ff;
+    box-shadow: 0 0 0 3px rgba(86, 105, 255, 0.15);
+}
+
+.AnalyzeBtn {
+    width: 100%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    padding: 14px;
+    background: linear-gradient(120deg, #3b5cff, #7d4dff);
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.AnalyzeBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 24px rgba(69, 90, 234, 0.25);
+}
+
+.AnalyzeBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.resultsPanel {
+    margin-top: 24px;
+    border-top: 1px solid #dce4ff;
+    padding-top: 20px;
+}
+
+.resultsTitle {
+    margin: 0 0 14px;
+    color: #0c1440;
+}
+
+.roleGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.roleCard {
+    background: white;
+    border: 1px solid #e1e8ff;
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 10px 22px rgba(18, 45, 128, 0.09);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: fadeSlideIn 0.4s ease;
+}
+
+.roleCard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 26px rgba(17, 53, 155, 0.14);
+}
+
+.roleCardTop {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.roleRank {
+    color: #4e5ca3;
+    font-size: 12px;
+}
+
+.roleTitle {
+    margin: 2px 0 0;
+    color: #111944;
+}
+
+.scoreBadge {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(130deg, #4869ff, #7b4dff);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.reasoning {
+    color: #394267;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.dimensionList {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.dimensionRow {
+    display: grid;
+    gap: 4px;
+}
+
+.dimensionMeta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #3f4a7b;
+}
+
+.progressTrack {
+    width: 100%;
+    height: 8px;
+    background: #edf1ff;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background: linear-gradient(120deg, #4c67ff, #9a4dff);
+    border-radius: inherit;
+    transition: width 0.5s ease;
+}
+
+.DashboardRight {
+    width: 25%;
+    height: fit-content;
+    box-sizing: border-box;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.DashboardRightTopCard{
+    border-radius: 16px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #dde6ff;
+    background: white;
+    box-shadow: 0 14px 26px rgba(16, 49, 142, 0.1);
+    animation: fadeSlideIn 0.45s ease;
+}
+
+.DashboardRightTopCard  div:first-child{
+    font-size: 20px;
+    font-weight: 700;
+    color: #101a4f;
+}
+
+.profileImg{
+    width: 85px ;
+    height: 85px;
+    border-radius: 100%;
+    margin: 16px 0;
+    object-fit: cover;
+    border: 3px solid #e3e9ff;
+}
+
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media screen and (max-width:780px){
+    .Dashboard{
+        flex-direction: column;
+        padding: 18px;
+    }
+    .DashboardLeft{
+        width: 100%;
+        padding: 16px;
+    }
+    .DashboardHeaderTitle{
+        font-size: 14px;
+    }
+    .DashboardHeaderLargeTitle{
+        font-size: 30px;
+    }
+    .DashboardRight{
+        width: 100%;
+    }
+    .DashboardUploadResume{
+        flex-direction: column;
+    }
+    .DashboardResumeBlock{
+        width: 100%;
+    }
+    .DashboardInputField{
+        width: 100%;
+    }
+    label{
+        width: 100%;
+        text-align: center;
+    }
+    .jobDesc{
+        width: 100%;
+    }
+    .AnalyzeBtn{
+        width: 100%;
+        padding: 12px;
+    }
+    .roleGrid {
+        grid-template-columns: 1fr;
+    }
+}

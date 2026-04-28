@@ -1,0 +1,52 @@
+.sideBar{
+    flex: 0.2;
+    background: linear-gradient(180deg, #121d64, #232f91);
+    color: white;
+    height: 100vh;
+    flex-shrink: 0;
+    box-shadow: 8px 0 22px rgba(10, 20, 73, 0.2);
+}
+
+.sideBarIcon{
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.sideBarTopContent{
+    font-size: 24px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.sideBarOptionsBlock{
+    margin-top: 30px;
+
+}
+
+
+.sideBarOption{
+    padding: 14px 18px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+    margin: 0 10px 8px;
+    border-radius: 12px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.sideBarOption:hover{
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateX(3px);
+}
+
+.selectedOption{
+    background-color: rgba(153, 174, 255, 0.25);
+
+}
